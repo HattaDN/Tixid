@@ -1,0 +1,3 @@
+- [x] Update resources/views/admin/movie/index.blade.php to remove static table rows and make tbody empty for DataTables
+- [x] Update routes/web.php to change deactivate route from DELETE to PUT
+- [x] Update app/Http/Controllers/MovieController.php to fix typos (activated -> actived, crerated_at -> created_at, widht -> width), change method name from nonaktived to deactivate, and fix datatables route and method
